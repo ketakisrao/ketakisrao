@@ -13,7 +13,6 @@ I'm a **Staff Software Engineer** based in San Jose, CA, with 10 years of experi
 - **Headless AI-Native Chat & Task Execution:** Designing and building a multi-turn natural language chat interface on a headless UI architecture to surface critical context and help users execute platform tasks seamlessly.
 - **Design System MCP Integration:** Integrated design systems via Figma Connect and MCP, creating interactive demos and documentation that empowered **400+ engineers** to generate production UI code with GenAI.
 - **Enterprise W-9 Collection AI Agent:** Orchestrated and scaled an enterprise W-9 AI agent by cleaning and structuring vendor datasets to ground LLM extraction, achieving **98% extraction accuracy** across **30,000+ monthly vendors** and doubling adoption from **17% to 35%** via contextual UX placement.
-- **Centralized Agent Grounding & Evals:** Designed and launched centralized grounding and continuous evaluation pipelines for autonomous AI agents, accelerating time-to-market across **4 product teams**.
 - **Real-Time Event Architecture & Frontend Performance:** Championed event-driven WebSocket standards that slashed global polling overhead by **82%** (from 52M to 9M weekly calls), built a custom GraphQL interceptor eliminating **99.4%** of API permission errors (~193k redundant daily calls), and cut page load times by **48%** through reusable libraries and Apollo caching.
 
 #### Education
