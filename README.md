@@ -21,5 +21,5 @@ I'm a **Staff Software Engineer** based in San Jose, CA, with 10 years of experi
 - **B.E. in Computer Science** — MS Ramaiah Institute of Technology (2015)
 
 #### Portfolio & Connect
-- 🌐 **Portfolio:** [https://ketakisrao.github.io/](https://ketakisrao.github.io/)
+- 🌐 **Portfolio:** [https://www.ketakisrao.com/](https://www.ketakisrao.com/)
 - 💼 **LinkedIn:** [linkedin.com/in/ketakisrao](https://www.linkedin.com/in/ketakisrao/)
