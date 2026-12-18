@@ -1,25 +1,25 @@
 ### Hi, I'm Ketaki Rao 👋
 
-I'm a **Staff Software Engineer** based in San Jose, CA, with 10 years of experience and graduate degrees in **Human-Computer Interaction (CMU MHCI)** and **Data Science**. I specialize in frontend architecture, UX engineering, and AI-powered product experiences—connecting UI systems, data grounding, and human workflows to drive clear, durable outcomes rather than shipping code in isolation.
+I'm a **Staff Software Engineer** in San Jose, CA, working on applied AI. I connect business strategy, technology and customer experience, and turn them into systems other teams can build on. My background is in **Human-Computer Interaction (HCI)** and **Data Science**, and I use data to decide where to invest next.
 
-#### What I Build & Focus On
-- **AI-Native & Headless UI:** Architecting headless UI layers and multi-turn natural language chat interfaces that surface high-priority information and guide users through completing work directly across the platform.
-- **Frontend & UX Architecture:** Building high-volume interfaces, modular React Micro-Frontends (MFEs), and shared component libraries with TypeScript, JavaScript, React, GraphQL, and Apollo caching.
-- **Design Systems & AI-Assisted UI:** Connecting design systems with generative AI via Figma Connect and Model Context Protocol (MCP) to generate design-system-compliant production UI code.
-- **AI Product Engineering & Grounding:** Building centralized data grounding, continuous LLM evaluation pipelines, benchmark/golden datasets, and OWASP LLM guardrails to mitigate hallucinations and ensure reliable agent behavior.
-- **Event-Driven & Cloud Systems:** Supporting user workflows with real-time WebSockets, GraphQL APIs, and distributed cloud infrastructure across GCP (Vertex AI, Cloud Run, BigQuery) and AWS (AppSync, Athena, Lambda, SageMaker).
+#### What I work on
+- **AI product engineering:** human-in-the-loop AI workflows, grounding and evaluation pipelines built for reliability and user trust.
+- **Frontend architecture:** high-volume interfaces and shared micro-frontends with TypeScript, React, Angular, GraphQL, Apollo Federation and Webpack Module Federation.
+- **Design systems:** linking design and engineering through component systems and Model Context Protocol (MCP) workflows that generate design-system-compliant code.
+- **Distributed systems:** event-driven services, real-time WebSockets and high-volume pipelines across Node.js, Python, Java, PostgreSQL, AWS and GCP.
 
-#### Selected Work & Impact
-- **Headless AI-Native Chat & Task Execution:** Designing and building a multi-turn natural language chat interface on a headless UI architecture to surface critical context and help users execute platform tasks seamlessly.
-- **Design System MCP Integration:** Integrated design systems via Figma Connect and MCP, creating interactive demos and documentation that empowered **400+ engineers** to generate production UI code with GenAI.
-- **Enterprise W-9 Collection AI Agent:** Orchestrated and scaled an enterprise W-9 AI agent by cleaning and structuring vendor datasets to ground LLM extraction, achieving **98% extraction accuracy** across **30,000+ monthly vendors** and doubling adoption from **17% to 35%** via contextual UX placement.
-- **Real-Time Event Architecture & Frontend Performance:** Championed event-driven WebSocket standards that slashed global polling overhead by **82%** (from 52M to 9M weekly calls), built a custom GraphQL interceptor eliminating **99.4%** of API permission errors (~193k redundant daily calls), and cut page load times by **48%** through reusable libraries and Apollo caching.
+#### Selected work
+- **[Document collection agent: adoption and accuracy](https://www.ketakisrao.com/work/document-agent):** took adoption from 17% to 35% in one quarter, and raised extraction accuracy from 92% to 98% with grounding and continuous evals, high enough to verify vendor details automatically. The grounding became a shared service that 4 more agent teams build on.
+- **[Unified add-vendor workflow](https://www.ketakisrao.com/work/unified-add-vendor):** unified separate add-vendor flows into one shared micro-frontend that 8 teams build on, and added document-based vector search. Delivery velocity doubled, network vendor adoption grew 14%, and in-network search returns rose from 42% to 60%.
+- **[Polling to WebSockets migration](https://www.ketakisrao.com/work/polling-to-websockets):** brought teams from polling to push on AWS AppSync, cutting weekly calls from 52M to 9M.
+- **Design system MCP integration:** linked Figma components to our design system for Figma MCP code generation, growing adoption from about 50 to **400+ engineers**.
+- **AP/AR action workspace:** a workspace that turns about 30 million events into clear action items for people.
 
 #### Education
 - **M.S. in Data Science** — University of the Cumberlands (2025)
 - **Master of Human-Computer Interaction (MHCI)** — Carnegie Mellon University (2020)
 - **B.E. in Computer Science** — MS Ramaiah Institute of Technology (2015)
 
-#### Portfolio & Connect
-- 🌐 **Portfolio:** [https://www.ketakisrao.com/](https://www.ketakisrao.com/)
+#### Links
+- 🌐 **Portfolio and writing:** [ketakisrao.com](https://www.ketakisrao.com/)
 - 💼 **LinkedIn:** [linkedin.com/in/ketakisrao](https://www.linkedin.com/in/ketakisrao/)
